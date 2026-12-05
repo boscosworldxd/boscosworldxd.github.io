@@ -1151,7 +1151,7 @@ async function cloudInit(){
     let n=0; const iv=setInterval(async()=>{ n++; await refreshEnt(); if(DB.paidGE||DB.paidC10||n>20){ clearInterval(iv); if(DB.paidGE||DB.paidC10) toast(true,"Unlocked. Enjoy!"); } },3000); }
 }
 
-show(st && DB.view==="report" && st.finished ? "report" : st && DB.view==="quiz" && !st.finished ? "quiz" : "home");
+DB.tab="hub"; show("home");  // always open on the platform home page
 cloudInit();
 }
 </script>
